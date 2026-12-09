@@ -1,0 +1,67 @@
+.aviso {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 2rem;
+  text-align: center;
+  color: var(--texto-secundario);
+  border: 1px dashed var(--borda);
+  border-radius: var(--raio);
+}
+
+.aviso__titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--texto);
+}
+
+.aviso__acao {
+  margin-top: 0.5rem;
+}
+
+.aviso--erro {
+  border-style: solid;
+  border-color: var(--erro);
+}
+
+.aviso--erro .aviso__titulo {
+  color: var(--erro);
+}
+
+/* sucesso e info são avisos curtos, em linha, depois de uma ação */
+.aviso--sucesso,
+.aviso--info {
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-style: solid;
+  border-left-width: 4px;
+}
+
+.aviso--sucesso {
+  border-color: var(--sucesso);
+}
+
+.aviso--sucesso .aviso__titulo {
+  color: var(--sucesso);
+}
+
+.aviso--info {
+  border-color: var(--marca);
+}
+
+.aviso--sucesso .aviso__titulo,
+.aviso--info .aviso__titulo {
+  font-size: 1rem;
+}
+
+.aviso--sucesso .aviso__acao,
+.aviso--info .aviso__acao {
+  margin: 0 0 0 auto;
+}

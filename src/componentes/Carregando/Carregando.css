@@ -1,0 +1,44 @@
+.carregando {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 2.5rem 1rem;
+  color: var(--texto-secundario);
+  font-family: var(--fonte-mono);
+  font-size: 0.9rem;
+}
+
+/* medidor de nível de amplificador: cinco barras subindo e descendo */
+.carregando__medidor {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 32px;
+}
+
+.carregando__medidor span {
+  width: 6px;
+  height: 100%;
+  background: var(--marca);
+  border-radius: 1px;
+  transform-origin: bottom;
+  animation: nivel 0.9s ease-in-out infinite;
+}
+
+.carregando__medidor span:nth-child(2) { animation-delay: 0.15s; }
+.carregando__medidor span:nth-child(3) { animation-delay: 0.3s; }
+.carregando__medidor span:nth-child(4) { animation-delay: 0.45s; }
+.carregando__medidor span:nth-child(5) { animation-delay: 0.6s; }
+
+@keyframes nivel {
+  0%, 100% { transform: scaleY(0.2); }
+  50% { transform: scaleY(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carregando__medidor span {
+    animation: none;
+    transform: scaleY(0.6);
+  }
+}

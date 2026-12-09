@@ -1,0 +1,49 @@
+.tooltip {
+  position: relative;
+  display: inline-flex;
+}
+
+.tooltip__balao {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 30;
+  width: max-content;
+  max-width: 240px;
+  padding: 0.4rem 0.7rem;
+  background: var(--texto);
+  color: var(--fundo);
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: center;
+  white-space: normal;
+  pointer-events: none;
+}
+
+.tooltip__balao--cima {
+  bottom: calc(100% + 8px);
+}
+
+.tooltip__balao--baixo {
+  top: calc(100% + 8px);
+}
+
+.tooltip__balao::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  margin-left: -5px;
+  border: 5px solid transparent;
+}
+
+.tooltip__balao--cima::after {
+  top: 100%;
+  border-top-color: var(--texto);
+}
+
+.tooltip__balao--baixo::after {
+  bottom: 100%;
+  border-bottom-color: var(--texto);
+}
