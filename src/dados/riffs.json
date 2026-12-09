@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1,
+    "titulo": "Galope em Mi",
+    "estilo": "rock",
+    "nivel": "iniciante",
+    "bpm": 100,
+    "afinacao": "E padrão",
+    "tecnica": "Palhetada alternada",
+    "descricao": "Riff de uma corda só, na sexta corda solta. Bom para o primeiro contato com palhetada alternada e com a mão esquerda andando pelas casas.",
+    "dicas": [
+      "Apoie a palma da mão direita perto da ponte para o som não embolar.",
+      "Use o dedo 1 na casa 2, o 2 na casa 3 e o 4 na casa 5.",
+      "Comece em 70 BPM e só suba quando a palhetada estiver regular."
+    ],
+    "passos": [[[6,0]],[[6,0]],[[6,3]],[[6,0]],[[6,5]],[[6,0]],[[6,3]],[[6,2]],[[6,0]],[[6,0]],[[6,3]],[[6,0]],[[6,5]],[[6,3]],[[6,2]],[[6,0]]]
+  },
+  {
+    "id": 2,
+    "titulo": "Quinta de Garagem",
+    "estilo": "rock",
+    "nivel": "iniciante",
+    "bpm": 110,
+    "afinacao": "E padrão",
+    "tecnica": "Power chords",
+    "descricao": "Power chords de duas notas trocando entre a sexta e a quinta corda. É o tipo de riff que sustenta uma música inteira de banda de garagem.",
+    "dicas": [
+      "O formato não muda: dedo 1 na corda de baixo e dedo 3 duas casas acima, na corda de cima.",
+      "Abafe as cordas que não tocam encostando de leve o dedo 1 nelas.",
+      "A pausa no fim de cada compasso é parte do riff: corte o som soltando a pressão."
+    ],
+    "passos": [[[6,3],[5,5]],[[6,3],[5,5]],[[6,5],[5,7]],[[6,5],[5,7]],[[6,6],[5,8]],[[6,5],[5,7]],[[6,3],[5,5]],[],[[5,3],[4,5]],[[5,3],[4,5]],[[5,5],[4,7]],[[5,5],[4,7]],[[6,3],[5,5]],[[6,3],[5,5]],[[6,3],[5,5]],[]]
+  },
+  {
+    "id": 3,
+    "titulo": "Blues da Varanda",
+    "estilo": "blues",
+    "nivel": "iniciante",
+    "bpm": 80,
+    "afinacao": "E padrão",
+    "tecnica": "Shuffle",
+    "descricao": "A base de blues mais tradicional que existe: duas notas balançando entre a quinta e a sexta do acorde, em Lá e depois em Ré.",
+    "dicas": [
+      "Toque com balanço: a primeira colcheia de cada par mais longa que a segunda.",
+      "Deixe o dedo 1 parado na casa 2 e só estique o dedo 3 ou 4 para a casa 4.",
+      "Palhetada sempre para baixo deixa o shuffle mais pesado."
+    ],
+    "passos": [[[5,0],[4,2]],[[5,0],[4,2]],[[5,0],[4,4]],[[5,0],[4,4]],[[5,0],[4,2]],[[5,0],[4,2]],[[5,0],[4,4]],[[5,0],[4,4]],[[4,0],[3,2]],[[4,0],[3,2]],[[4,0],[3,4]],[[4,0],[3,4]],[[4,0],[3,2]],[[4,0],[3,2]],[[4,0],[3,4]],[[4,0],[3,4]]]
+  },
+  {
+    "id": 4,
+    "titulo": "Pentatônica Subindo",
+    "estilo": "blues",
+    "nivel": "intermediario",
+    "bpm": 90,
+    "afinacao": "E padrão",
+    "tecnica": "Pentatônica menor",
+    "descricao": "A primeira posição da pentatônica de Lá menor, subindo até a primeira corda e voltando um pedaço. Serve de aquecimento e de mapa para improvisar.",
+    "dicas": [
+      "Dedo 1 fica na casa 5 o tempo todo; as notas de cima são dos dedos 3 e 4.",
+      "Conte em voz alta: duas notas por corda, uma por tempo no metrônomo dividido.",
+      "Quando decorar, tente tocar de trás para frente."
+    ],
+    "passos": [[[6,5]],[[6,8]],[[5,5]],[[5,7]],[[4,5]],[[4,7]],[[3,5]],[[3,7]],[[2,5]],[[2,8]],[[1,5]],[[1,8]],[[1,5]],[[2,8]],[[2,5]],[[3,7]]]
+  },
+  {
+    "id": 5,
+    "titulo": "Funk da Abafada",
+    "estilo": "funk",
+    "nivel": "intermediario",
+    "bpm": 96,
+    "afinacao": "E padrão",
+    "tecnica": "Notas abafadas",
+    "descricao": "Linha de uma nota com batidas abafadas no meio. O x na tablatura é a corda tocada sem pressionar, só encostando o dedo.",
+    "dicas": [
+      "A mão direita não para: ela sobe e desce sempre, acertando a corda só quando precisa.",
+      "Para o x, alivie a pressão do dedo sem tirá-lo da corda.",
+      "Pense mais em ritmo do que em nota: o groove vem das abafadas."
+    ],
+    "passos": [[[3,7]],[[3,"x"]],[[3,7]],[[3,"x"]],[[3,9]],[[3,"x"]],[[3,7]],[[4,9]],[[4,7]],[[4,"x"]],[[4,7]],[[4,"x"]],[[3,7]],[[3,"x"]],[[3,9]],[[3,7]]]
+  },
+  {
+    "id": 6,
+    "titulo": "Martelo em Drop D",
+    "estilo": "metal",
+    "nivel": "intermediario",
+    "bpm": 130,
+    "afinacao": "Drop D",
+    "tecnica": "Power chord de um dedo",
+    "descricao": "Com a sexta corda afinada um tom abaixo, o power chord vira uma pestana de um dedo só. Corda solta pesada intercalada com acordes que sobem e descem.",
+    "dicas": [
+      "Afine a sexta corda em Ré: ela deve soar igual à quarta corda solta, uma oitava abaixo.",
+      "Use a lateral do dedo 1 deitada nas três cordas graves.",
+      "Abafe a corda solta com a palma da mão direita para o som ficar seco."
+    ],
+    "passos": [[[6,0]],[[6,0]],[[6,0]],[[6,3],[5,3],[4,3]],[[6,0]],[[6,0]],[[6,5],[5,5],[4,5]],[],[[6,0]],[[6,0]],[[6,0]],[[6,3],[5,3],[4,3]],[[6,6],[5,6],[4,6]],[[6,5],[5,5],[4,5]],[[6,3],[5,3],[4,3]],[]]
+  },
+  {
+    "id": 7,
+    "titulo": "Cavalgada",
+    "estilo": "metal",
+    "nivel": "avancado",
+    "bpm": 150,
+    "afinacao": "E padrão",
+    "tecnica": "Palhetada rápida",
+    "descricao": "Sexta corda solta repetida em velocidade, com notas de resposta no fim de cada grupo. O desafio é manter a mão direita firme por todo o riff.",
+    "dicas": [
+      "Antes de subir o andamento, toque o riff inteiro limpo em 100 BPM.",
+      "Movimento curto, só do pulso: o braço não deve se mexer.",
+      "Se cansar, pare. Tensão no antebraço atrapalha mais do que ajuda."
+    ],
+    "passos": [[[6,0]],[[6,0]],[[6,0]],[[6,3]],[[6,0]],[[6,0]],[[6,0]],[[6,5]],[[6,0]],[[6,0]],[[6,0]],[[6,6]],[[6,5]],[[6,3]],[[5,2]],[[6,0]]]
+  },
+  {
+    "id": 8,
+    "titulo": "Arpejo de Fogueira",
+    "estilo": "acustico",
+    "nivel": "iniciante",
+    "bpm": 84,
+    "afinacao": "E padrão",
+    "tecnica": "Arpejo",
+    "descricao": "Os acordes de Sol e Dó tocados nota por nota, subindo e descendo. Funciona tanto com palheta quanto com os dedos.",
+    "dicas": [
+      "Monte o acorde inteiro antes de começar e deixe as notas soarem juntas.",
+      "Troque de acorde só no último tempo, sem pressa.",
+      "Com os dedos: polegar nas cordas graves, indicador, médio e anelar nas agudas."
+    ],
+    "passos": [[[6,3]],[[4,0]],[[3,0]],[[2,0]],[[1,3]],[[2,0]],[[3,0]],[[4,0]],[[5,3]],[[4,2]],[[3,0]],[[2,1]],[[1,0]],[[2,1]],[[3,0]],[[4,2]]]
+  },
+  {
+    "id": 9,
+    "titulo": "Contratempo",
+    "estilo": "reggae",
+    "nivel": "iniciante",
+    "bpm": 76,
+    "afinacao": "E padrão",
+    "tecnica": "Acorde no contratempo",
+    "descricao": "Acordes curtos de Lá menor e Ré menor tocados só na segunda metade de cada tempo. O silêncio entre eles é o que dá o balanço.",
+    "dicas": [
+      "Conte 1 e 2 e 3 e 4 e: o acorde cai sempre no \"e\".",
+      "Logo depois de tocar, alivie a mão esquerda para o som parar.",
+      "Palhetada curta para baixo, só nas três cordas agudas."
+    ],
+    "passos": [[],[[3,5],[2,5],[1,5]],[],[[3,5],[2,5],[1,5]],[],[[3,5],[2,5],[1,5]],[],[[3,5],[2,5],[1,5]],[],[[3,7],[2,6],[1,5]],[],[[3,7],[2,6],[1,5]],[],[[3,7],[2,6],[1,5]],[],[[3,7],[2,6],[1,5]]]
+  },
+  {
+    "id": 10,
+    "titulo": "Ligados em Lá",
+    "estilo": "rock",
+    "nivel": "avancado",
+    "bpm": 120,
+    "afinacao": "E padrão",
+    "tecnica": "Hammer-on e pull-off",
+    "descricao": "Frase rápida na região da casa 5, descendo pelas cordas. Pares de notas na mesma corda são feitos com ligado: só a primeira é palhetada.",
+    "dicas": [
+      "Hammer-on: bata o dedo com força na casa, sem palhetar de novo.",
+      "Pull-off: puxe a corda de leve para baixo ao tirar o dedo.",
+      "Ligados soam mais baixo; compense com mais força na mão esquerda, não na palheta."
+    ],
+    "passos": [[[1,5]],[[1,8]],[[1,5]],[[2,8]],[[2,5]],[[2,8]],[[3,7]],[[3,5]],[[3,7]],[[3,5]],[[4,7]],[[4,5]],[[4,7]],[[5,7]],[[5,5]],[[5,7]]]
+  },
+  {
+    "id": 11,
+    "titulo": "Dedilhado em Ré",
+    "estilo": "acustico",
+    "nivel": "intermediario",
+    "bpm": 72,
+    "afinacao": "E padrão",
+    "tecnica": "Baixo alternado",
+    "descricao": "O polegar alterna entre duas cordas graves enquanto os outros dedos tocam as agudas. Primeiro em Ré, depois em Sol.",
+    "dicas": [
+      "Treine só o polegar primeiro, até o baixo sair automático.",
+      "Depois junte os dedos de cima, um de cada vez.",
+      "Mantenha o mesmo volume entre baixo e agudos."
+    ],
+    "passos": [[[4,0]],[[1,2]],[[3,2]],[[2,3]],[[5,0]],[[1,2]],[[3,2]],[[2,3]],[[6,3]],[[1,3]],[[3,0]],[[2,0]],[[4,0]],[[1,3]],[[3,0]],[[2,0]]]
+  },
+  {
+    "id": 12,
+    "titulo": "Riff do Ônibus",
+    "estilo": "pop",
+    "nivel": "iniciante",
+    "bpm": 105,
+    "afinacao": "E padrão",
+    "tecnica": "Notas soltas",
+    "descricao": "Uma linha simples entre a quinta e a sexta corda, daquelas que grudam na cabeça. Quase todas as notas estão nas primeiras casas.",
+    "dicas": [
+      "Cante a melodia antes de tocar: ajuda a lembrar a ordem das notas.",
+      "Deixe as cordas soltas soarem até a próxima nota.",
+      "Repita o riff quatro vezes seguidas sem parar."
+    ],
+    "passos": [[[5,3]],[[5,3]],[[4,0]],[[4,2]],[[5,3]],[[5,3]],[[4,2]],[[4,0]],[[6,3]],[[6,3]],[[5,0]],[[5,2]],[[6,3]],[[6,5]],[[6,3]],[[6,0]]]
+  }
+]
