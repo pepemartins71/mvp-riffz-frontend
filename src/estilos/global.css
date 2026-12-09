@@ -1,0 +1,73 @@
+:root {
+  --fundo: #0F0F0F;
+  --superficie: #171717;
+  --borda: #2B2B2B;
+  --marca: #E8A020;
+  --texto: #F0EDE8;
+  --texto-secundario: #A8A39B;
+  --erro: #E05A4E;
+  --sucesso: #5FB877;
+
+  --fonte-titulo: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --fonte-texto: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --fonte-mono: "IBM Plex Mono", Consolas, monospace;
+
+  --raio: 6px;
+  --largura-maxima: 1100px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: var(--fonte-texto);
+  font-size: 1rem;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+a {
+  color: var(--marca);
+}
+
+input, textarea, select, button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+:focus-visible {
+  outline: 2px solid var(--marca);
+  outline-offset: 2px;
+}
+
+.principal {
+  max-width: var(--largura-maxima);
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.visualmente-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
