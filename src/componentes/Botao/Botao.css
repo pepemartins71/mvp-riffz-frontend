@@ -87,3 +87,10 @@
   from { opacity: 0.25; }
   to { opacity: 1; }
 }
+
+.botao--sucesso,
+.botao--sucesso:hover {
+  background: transparent;
+  border-color: var(--sucesso);
+  color: var(--sucesso);
+}

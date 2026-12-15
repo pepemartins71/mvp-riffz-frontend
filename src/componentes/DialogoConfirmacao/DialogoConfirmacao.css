@@ -1,0 +1,34 @@
+.dialogo {
+  margin: auto;
+  width: min(420px, calc(100% - 2rem));
+  background: var(--superficie);
+  color: var(--texto);
+  border: 1px solid var(--borda);
+  border-top: 2px solid var(--marca);
+  border-radius: var(--raio);
+  padding: 1.5rem;
+}
+
+.dialogo::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+}
+
+.dialogo h2 {
+  font-size: 1.3rem;
+  margin-bottom: 0.75rem;
+}
+
+.dialogo__texto {
+  color: var(--texto-secundario);
+}
+
+.dialogo__texto strong {
+  color: var(--marca);
+}
+
+.dialogo__acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
