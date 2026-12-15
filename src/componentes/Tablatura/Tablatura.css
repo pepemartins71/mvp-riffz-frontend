@@ -1,0 +1,85 @@
+.tablatura {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem 0;
+  font-family: var(--fonte-mono);
+  font-size: 0.95rem;
+}
+
+.tablatura__compasso {
+  display: flex;
+  border-right: 2px solid var(--texto-secundario);
+}
+
+.tablatura__compasso:first-child .tablatura__cordas {
+  border-left: none;
+}
+
+.tablatura__cordas {
+  display: flex;
+  flex-direction: column;
+  padding-right: 0.4rem;
+  border-left: 2px solid var(--texto-secundario);
+  color: var(--texto-secundario);
+}
+
+.tablatura__compasso:not(:first-child) .tablatura__cordas span {
+  visibility: hidden;
+}
+
+.tablatura__cordas span,
+.tablatura__casa {
+  height: 1.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tablatura__passo {
+  display: flex;
+  flex-direction: column;
+  width: 2rem;
+  border-radius: 3px;
+  transition: background 0.08s;
+}
+
+/* a linha de cada corda passa por trás do número da casa */
+.tablatura__casa {
+  background: linear-gradient(var(--borda), var(--borda)) center / 100% 1px no-repeat;
+}
+
+.tablatura__casa b {
+  min-width: 1.3em;
+  padding: 0 2px;
+  background: var(--superficie);
+  color: var(--texto);
+  font-weight: 400;
+  text-align: center;
+}
+
+.tablatura__passo--atual {
+  background: rgba(232, 160, 32, 0.18);
+}
+
+.tablatura__passo--atual .tablatura__casa b {
+  background: var(--marca);
+  color: var(--fundo);
+  border-radius: 3px;
+}
+
+/* no celular cada compasso fica numa linha e precisa dos nomes das cordas */
+@media (max-width: 720px) {
+  .tablatura__compasso:not(:first-child) .tablatura__cordas span {
+    visibility: visible;
+  }
+
+  .tablatura__compasso .tablatura__cordas {
+    border-left: none;
+  }
+}
+
+@media (max-width: 400px) {
+  .tablatura__passo {
+    width: 1.7rem;
+  }
+}
