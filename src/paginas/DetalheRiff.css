@@ -1,0 +1,128 @@
+.detalhe {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.detalhe__voltar {
+  align-self: flex-start;
+  color: var(--texto-secundario);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.detalhe__voltar:hover {
+  color: var(--marca);
+}
+
+.detalhe__cabecalho {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 720px;
+}
+
+.detalhe__estilo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-family: var(--fonte-mono);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--texto-secundario);
+}
+
+.detalhe__cabecalho h1 {
+  font-size: 2.6rem;
+  color: var(--marca);
+}
+
+.detalhe__descricao {
+  font-size: 1.1rem;
+  color: var(--texto-secundario);
+}
+
+.detalhe__dados {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 2rem;
+  margin-top: 0.5rem;
+}
+
+.detalhe__dados dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--texto-secundario);
+}
+
+.detalhe__dados dd {
+  font-family: var(--fonte-mono);
+  font-size: 1.1rem;
+}
+
+.detalhe__secao {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.25rem;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.detalhe__secao h2 {
+  font-size: 1.3rem;
+}
+
+.detalhe__titulo-secao {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.detalhe__ajuda {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50%;
+  border: 1px solid var(--texto-secundario);
+  background: transparent;
+  color: var(--texto-secundario);
+  font-family: var(--fonte-mono);
+  font-size: 0.8rem;
+  cursor: help;
+}
+
+.detalhe__ajuda:hover,
+.detalhe__ajuda:focus-visible {
+  border-color: var(--marca);
+  color: var(--marca);
+}
+
+.detalhe__tablatura {
+  overflow-x: auto;
+  padding: 0.5rem 0;
+}
+
+.detalhe__dicas {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding-left: 1.25rem;
+}
+
+.detalhe__dicas li::marker {
+  font-family: var(--fonte-mono);
+  color: var(--marca);
+}
+
+@media (max-width: 720px) {
+  .detalhe__cabecalho h1 {
+    font-size: 2rem;
+  }
+
+  .detalhe__secao {
+    padding: 1rem;
+  }
+}
