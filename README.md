@@ -46,6 +46,7 @@ Desenvolvido por **Pedro Martins Caires** como MVP da disciplina **Desenvolvimen
 - [React Router](https://reactrouter.com/) para as rotas
 - [Vite](https://vite.dev/) como servidor de desenvolvimento e empacotador
 - CSS puro com variáveis, flexbox e grid, um arquivo por componente
+- [ESLint](https://eslint.org/) com as regras oficiais de hooks do React
 - Web Audio API para o clique do metrônomo
 - `localStorage` para guardar o treino
 - Google Fonts: Barlow Condensed, Source Sans 3 e IBM Plex Mono
@@ -91,6 +92,7 @@ Não há back-end: as requisições são **simuladas**. O arquivo `src/servicos/
 |---------|-----------|
 | `npm run build` | gera a versão de produção na pasta `dist/` |
 | `npm run preview` | serve a versão de produção localmente para conferir |
+| `npm run lint` | verifica o código com o ESLint, incluindo as regras de hooks do React |
 
 ---
 
@@ -123,9 +125,10 @@ mvp-riffz-frontend/
 │   ├── hooks/                # useMetronomo
 │   ├── paginas/              # Inicio, Riffs, DetalheRiff, MeuTreino e NaoEncontrada
 │   ├── servicos/             # leitura do JSON e envio simulado
-│   ├── utils/
+│   ├── utilitarios/          # funções de texto
 │   ├── App.jsx               # definição das rotas
 │   └── main.jsx              # ponto de entrada
+├── eslint.config.js
 ├── index.html
 ├── package.json
 └── vite.config.js
