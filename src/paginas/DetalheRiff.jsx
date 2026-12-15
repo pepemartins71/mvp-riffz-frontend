@@ -17,28 +17,28 @@ export default function DetalheRiff() {
   const { id } = useParams();
   const navigate = useNavigate();
   const { adicionarRiff } = useTreino();
-  const [riff, setRiff] = useState(null);
-  const [erro, setErro] = useState("");
+  const [resultado, setResultado] = useState({ id: null, riff: null, erro: "" });
   const [bpm, setBpm] = useState(100);
 
   useEffect(() => {
     let ativo = true;
-    setRiff(null);
-    setErro("");
 
     buscarRiff(id)
       .then((dados) => {
         if (ativo) {
-          setRiff(dados);
+          setResultado({ id, riff: dados, erro: "" });
           setBpm(dados.bpm);
         }
       })
-      .catch((motivo) => ativo && setErro(motivo.message));
+      .catch((motivo) => ativo && setResultado({ id, riff: null, erro: motivo.message }));
 
     return () => {
       ativo = false;
     };
   }, [id]);
+
+  // enquanto a busca do id atual não volta, a página mostra o carregando
+  const { riff, erro } = resultado.id === id ? resultado : { riff: null, erro: "" };
 
   const metronomo = useMetronomo(bpm, riff ? riff.passos.length : 16);
 
