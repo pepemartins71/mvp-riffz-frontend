@@ -1,0 +1,102 @@
+.metronomo {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.5rem;
+  padding: 1rem;
+  background: var(--fundo);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+}
+
+.metronomo__leds {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.metronomo__led {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #3A2A10;
+  border: 1px solid #5A4018;
+}
+
+.metronomo__led:first-child {
+  background: #3A1A16;
+  border-color: #5A2A22;
+}
+
+.metronomo__led--aceso {
+  background: var(--marca);
+  border-color: var(--marca);
+  box-shadow: 0 0 10px var(--marca);
+}
+
+.metronomo__led--aceso:first-child {
+  background: var(--erro);
+  border-color: var(--erro);
+  box-shadow: 0 0 10px var(--erro);
+}
+
+.metronomo__andamento {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.metronomo__ajuste {
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: 1px solid var(--borda);
+  background: var(--superficie);
+  color: var(--texto);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.metronomo__ajuste:hover {
+  border-color: var(--marca);
+}
+
+.metronomo__bpm {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: baseline;
+  column-gap: 0.35rem;
+}
+
+.metronomo__bpm output {
+  font-family: var(--fonte-mono);
+  font-size: 1.8rem;
+  color: var(--marca);
+  min-width: 3ch;
+  text-align: right;
+}
+
+.metronomo__bpm span {
+  font-family: var(--fonte-mono);
+  font-size: 0.8rem;
+  color: var(--texto-secundario);
+}
+
+.metronomo__bpm input {
+  grid-column: 1 / -1;
+  width: 140px;
+  accent-color: var(--marca);
+  cursor: pointer;
+}
+
+.metronomo__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+@media (max-width: 720px) {
+  .metronomo__acoes {
+    margin-left: 0;
+  }
+}
