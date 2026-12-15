@@ -43,6 +43,10 @@
   cursor: help;
 }
 
+.item-treino__progresso span {
+  min-width: 7ch;
+}
+
 .item-treino__barra {
   width: 110px;
   height: 8px;
