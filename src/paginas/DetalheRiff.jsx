@@ -1,10 +1,12 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import { buscarRiff } from "../servicos/riffs.js";
 import { ESTILOS, NIVEIS } from "../dados/rotulos.js";
+import { useTreino } from "../contextos/TreinoContexto.jsx";
 import useMetronomo from "../hooks/useMetronomo.js";
 import Aviso from "../componentes/Aviso/Aviso.jsx";
 import Botao from "../componentes/Botao/Botao.jsx";
+import BotaoTreino from "../componentes/BotaoTreino/BotaoTreino.jsx";
 import Carregando from "../componentes/Carregando/Carregando.jsx";
 import Metronomo from "../componentes/Metronomo/Metronomo.jsx";
 import Tablatura from "../componentes/Tablatura/Tablatura.jsx";
@@ -13,6 +15,8 @@ import "./DetalheRiff.css";
 
 export default function DetalheRiff() {
   const { id } = useParams();
+  const navigate = useNavigate();
+  const { adicionarRiff } = useTreino();
   const [riff, setRiff] = useState(null);
   const [erro, setErro] = useState("");
   const [bpm, setBpm] = useState(100);
@@ -37,6 +41,11 @@ export default function DetalheRiff() {
   }, [id]);
 
   const metronomo = useMetronomo(bpm, riff ? riff.passos.length : 16);
+
+  function registrarPratica() {
+    adicionarRiff(riff.id);
+    navigate("/treino", { state: { riffId: riff.id } });
+  }
 
   if (erro) {
     return (
@@ -84,6 +93,15 @@ export default function DetalheRiff() {
             <dd>{riff.tecnica}</dd>
           </div>
         </dl>
+
+        <div className="detalhe__acoes">
+          <BotaoTreino riffId={riff.id} />
+          <Tooltip texto="Abre o seu treino com este riff já escolhido no formulário">
+            <Botao variante="discreto" onClick={registrarPratica}>
+              Registrar prática
+            </Botao>
+          </Tooltip>
+        </div>
       </header>
 
       <section className="detalhe__secao">

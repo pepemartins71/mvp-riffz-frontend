@@ -1,5 +1,6 @@
 import { ESTILOS, NIVEIS } from "../../dados/rotulos.js";
 import Botao from "../Botao/Botao.jsx";
+import BotaoTreino from "../BotaoTreino/BotaoTreino.jsx";
 import Tooltip from "../Tooltip/Tooltip.jsx";
 import "./CartaoRiff.css";
 
@@ -37,6 +38,7 @@ export default function CartaoRiff({ riff }) {
 
       <div className="cartao-riff__acoes">
         <Botao para={`/riffs/${riff.id}`}>Abrir riff</Botao>
+        <BotaoTreino riffId={riff.id} />
       </div>
     </li>
   );
