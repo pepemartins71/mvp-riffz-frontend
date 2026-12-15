@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import { ESTILOS } from "../../dados/rotulos.js";
 import Botao from "../Botao/Botao.jsx";
 import Tooltip from "../Tooltip/Tooltip.jsx";
-import { contar } from "../../utils/texto.js";
+import { contar } from "../../utilitarios/texto.js";
 import "./ItemTreino.css";
 
 export default function ItemTreino({ riff, sessoes, aoRemover }) {

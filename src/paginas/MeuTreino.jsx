@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router";
 import { listarRiffs } from "../servicos/riffs.js";
 import { useTreino } from "../contextos/TreinoContexto.jsx";
-import { contar } from "../utils/texto.js";
+import { contar } from "../utilitarios/texto.js";
 import Aviso from "../componentes/Aviso/Aviso.jsx";
 import Botao from "../componentes/Botao/Botao.jsx";
 import Carregando from "../componentes/Carregando/Carregando.jsx";
