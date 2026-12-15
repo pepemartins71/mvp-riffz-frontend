@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import { Link, NavLink, useLocation } from "react-router";
+import { useState } from "react";
+import { Link, NavLink } from "react-router";
 import "./Cabecalho.css";
 
 const LINKS = [
@@ -10,17 +10,11 @@ const LINKS = [
 
 export default function Cabecalho() {
   const [menuAberto, setMenuAberto] = useState(false);
-  const { pathname } = useLocation();
-
-  // fecha o menu do celular depois de trocar de página
-  useEffect(() => {
-    setMenuAberto(false);
-  }, [pathname]);
 
   return (
     <header className="cabecalho">
       <div className="cabecalho__conteudo">
-        <Link to="/" className="cabecalho__marca">
+        <Link to="/" className="cabecalho__marca" onClick={() => setMenuAberto(false)}>
           Riffz<span className="cabecalho__slogan">acervo de riffs para estudar</span>
         </Link>
 
@@ -36,7 +30,13 @@ export default function Cabecalho() {
 
         <nav id="menu-principal" className={menuAberto ? "menu menu--aberto" : "menu"}>
           {LINKS.map((link) => (
-            <NavLink key={link.para} to={link.para} end={link.para === "/"} className="menu__link">
+            <NavLink
+              key={link.para}
+              to={link.para}
+              end={link.para === "/"}
+              className="menu__link"
+              onClick={() => setMenuAberto(false)}
+            >
               {link.rotulo}
             </NavLink>
           ))}
